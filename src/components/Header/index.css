@@ -1,0 +1,63 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+@import url(https://db.onlinewebfonts.com/c/ca671f001f1c1ac07ba12ef439e7e65a?family=Simplon+Norm);
+.header {
+  display: flex;
+  flex-direction: column;
+  border-bottom: 1px solid #E5E5E5;
+  width: 100%;
+}
+
+.header-container {
+  margin-left: 96px;
+  margin-top: 40px;
+  margin-right: 96px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo-text {
+  font-family: "inter";
+  font-weight: 800;
+  font-style: Bold;
+  font-size: 36px;
+  line-height: 100%;
+  letter-spacing: 1px;
+  vertical-align: middle;
+}
+.header-icons {
+  width: 244px;
+  opacity: 1;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.eng-text {
+  font-family: Simplon Norm;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 1px;
+  vertical-align: middle;
+}
+
+.header-options {
+  margin-top: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 64px;
+margin-bottom: 30px;
+  font-family: Simplon Norm;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 1px;
+  vertical-align: middle;
+}
+
+a {
+  color: #252020;
+}
